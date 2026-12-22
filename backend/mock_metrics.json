@@ -1,0 +1,43 @@
+{
+  "updated_at": "2026-12-22",
+  "recommended_thresholds": {
+    "alert": 0.50,
+    "block": 0.80
+  },
+  "dga_models": [
+    {
+      "name": "Random Forest",
+      "accuracy": 0.952,
+      "precision": 0.948,
+      "recall": 0.956,
+      "f1_score": 0.952,
+      "is_active": true
+    },
+    {
+      "name": "1D-CNN",
+      "accuracy": 0.971,
+      "precision": 0.969,
+      "recall": 0.973,
+      "f1_score": 0.971,
+      "is_active": true
+    }
+  ],
+  "tunneling_models": [
+    {
+      "name": "Random Forest",
+      "accuracy": 0.935,
+      "precision": 0.928,
+      "recall": 0.941,
+      "f1_score": 0.934,
+      "is_active": true
+    },
+    {
+      "name": "Isolation Forest",
+      "accuracy": 0.884,
+      "precision": 0.860,
+      "recall": 0.905,
+      "f1_score": 0.882,
+      "is_active": true
+    }
+  ]
+}

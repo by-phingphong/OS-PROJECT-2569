@@ -221,3 +221,10 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Project runtime SQLite database & exports
+data/*.db
+data/*.db-wal
+data/*.db-shm
+*.csv
+
